@@ -1,9 +1,9 @@
 cask "cyberdog" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.21.2"
-  sha256 arm:   "1b4e295a09068a83abbb77e9b3f2f0f250f47f938cc75cd1e4b3e72d56d39f3b",
-         intel: "c58449af60e3594b73711b651bbec710a4b26bd4886fa171e5a5f8c7ea58498f"
+  version "2.2.0"
+  sha256 arm:   "443ce03ae25d4d178963cd7f8588fd474192387a4a8f77da9ff5e689a944630b",
+         intel: "75a45bbaecf3c4c1d48cff579c111455721bad4860f0cad1888dca8df9095f9d"
 
   url "https://github.com/pickywawa/cyberdog/releases/download/v#{version}/Cyberdog-#{version}-mac-#{arch}.dmg"
   name "Cyberdog"
